@@ -5,8 +5,9 @@ Use one issue per problem, and create multiple issues to represent multiple prob
 Use the command `git flow feature start <branch-name>` to open the branch.
 - Track one's edits with git commits.
 - Once one is done with one's edits, open a pull request on Github to merge the branch's edits into `develop`.
-= Describe the pull request's edits in a `newsfragment` for towncrier.  
-   - Create the entry with `touch src/checkrs/newsfragment/<pull-request-id>.<fragment-type>` where <fragment-type> extension is as described [here](https://github.com/twisted/towncrier#news-fragments) and the <pull-request-id> is as shown on Github.
+- Describe the pull request's edits in a `newsfragment` for towncrier.  
+   - Create the entry with `touch src/checkrs/newsfragment/<pull-request-id>.<fragment-type>`.  
+   `<fragment-type>` extension is as described [here](https://github.com/twisted/towncrier#news-fragments) and the `<pull-request-id>` is as shown on Github.
    - Edit the file to add the news-blurb-like description of the pull request's edits.
    - Commit the newfragment to the repo, and push the changes to the remote repository.
 - Once all tests have passed and the pull request is approved,  
