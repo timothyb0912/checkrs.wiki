@@ -26,7 +26,7 @@ Note that the current version number can be viewed in `src/checkrs/__init__.py`
 - Refine and commit the CHANGELOG edits.
 - Now, actually bump the version using
 ```
-bump2version --dry-run --verbose --current-version <current-version> patch src/checkrs/__init__.py
+bump2version --verbose --current-version <current-version> patch src/checkrs/__init__.py
 ```
 
 # Publishing
