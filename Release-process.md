@@ -24,6 +24,10 @@ Note that the current version number can be viewed in `src/checkrs/__init__.py`
 - View Changelog additions for the release with `towncrier --draft`
 - Make CHANGELOG edits by running `towncrier` at the command line.
 - Refine and commit the CHANGELOG edits.
+- Now, actually bump the version using
+```
+bump2version --dry-run --verbose --current-version <current-version> patch src/checkrs/__init__.py
+```
 
 # Publishing
 - Open a pull request for the release. Point the branch at `stable` as the comparison branch.
